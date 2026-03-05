@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="css/style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nombre de la pagina</title>
+</head>
+<body>
+    <nav class="navbar">
+            <div class="logo">yoss</div>
+    <ul class="menu">
+        <li><a href="inicio">inicio</a>
+            <li><a href="sobre">sobre</a>
+                <li><a href="servicio">servicio</a>
+                    <li><a href="contacto">contacto</a>
+    </ul>
+    <a class="btn" href="contacto">contacto</a>
+    </nav>
+
+<header id="inicio" class="banner">
+    <div class="banner-texto">
+        <h1>desbloquea tu potencial con diseño y creatividad</h1>
+        <p>explora, aprende y crece con mi experiencia en diseño digital y branding</p>
+
+        <div class="cta-group">
+            <a class="btn-primario" href="proyectos">ver proyectos</a>
+            <a class="btn-primario" href="proyectos">ver proyectos</a>
+        </div>
+    </div>
+</header>
+
+<!-- SOBRE MÍ -->
+    <section id="sobre" class="container panel">
+      <h2>Perfil</h2>
+      <p>
+        Estudiante del área de Publicidad y Marketing con interés en la creación de estrategias de comunicación, 
+        producción audiovisual y desarrollo de contenido creativo para marcas. Posee habilidades en análisis de ideas,
+        conceptualización de proyectos y elaboración de propuestas visuales que aporten valor a las empresas. Se destaca
+        por su pensamiento creativo, capacidad para trabajar en equipo y disposición para aprender
+         y aplicar herramientas modernas de marketing y comunicación.
+.
+      </p>
+    </section>
+
+<!-- SERVICIOS -->
+    <section id="servicios" class="container panel">
+      <h2>Mis Servicios</h2>
+      <div class="tarjetas">
+        <article class="card">
+          <h3>Diseño Web</h3>
+          <p>Desarrollo sitios modernos y adaptativos con HTML, CSS y buenas prácticas de accesibilidad.</p>
+        </article>
+        <article class="card">
+          <h3>Branding</h3>
+          <p>Construyo identidades visuales coherentes y memorables con guías de estilo completas.</p>
+        </article>
+        <article class="card">
+          <h3>Marketing Digital</h3>
+          <p>Estrategias visuales que potencian el alcance y la conversión en redes sociales.</p>
+        </article>
+      </div>
+    </section>
+    
+<!-- HABILIDADES (TABLA) -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML &amp; CSS</td>
+            <td>Avanzado</td>
+            <td>3 años</td>
+          </tr>
+          <tr>
+            <td>Photoshop / Illustrator</td>
+            <td>Avanzado</td>
+            <td>5 años</td>
+          </tr>
+          <tr>
+            <td>UX/UI Design</td>
+            <td>Intermedio</td>
+            <td>2 años</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+
+<!-- PROYECTOS (EJEMPLO CON IMÁGENES Y LISTA) -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="img/IMG_8309.jpg" alt="Miniatura del Proyecto 1">
+          <div class="card-content">
+            <h3>Proyecto 1 – App Salud</h3>
+            <ol>
+              <li>Investigación con usuarios.</li>
+              <li>Prototipo de alta fidelidad.</li>
+              <li>Entrega a desarrollo.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/imag2.jpg" alt="Miniatura del Proyecto 2">
+          <div class="card-content">
+            <h3>Proyecto 2 – Ecommerce</h3>
+            <ol>
+              <li>Arquitectura de información.</li>
+              <li>Checkout optimizado.</li>
+              <li>Pruebas A/B.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/imag 3.jpg" alt="Miniatura del Proyecto 3">
+          <div class="card-content">
+            <h3>Proyecto 3 – Branding</h3>
+            <ol>
+              <li>Naming y tono de marca.</li>
+              <li>Logo + sistema gráfico.</li>
+              <li>Guía de uso.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+<!-- CONTACTO + REDES -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+
+      <div class="redes">
+        <a class="social fb" href="#" aria-label="Facebook">Facebook</a>
+        <a class="social ig" href="#" aria-label="Instagram">Instagram</a>
+        <a class="social tk" href="#" aria-label="TikTok">TikTok</a>
+        <a class="social be" href="#" aria-label="Behance">Behance</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio de Nombre Apellido. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+
+    
+</body>
+</html>
+
+
+    
+
+
+
+
+    
